@@ -7,6 +7,6 @@ It listens to your meeting and writes the notes. In Urdu, English or both, on yo
 - See how it works: [sunlikh.com](https://sunlikh.com)
 - User guide: [sunlikh.com/guide](https://sunlikh.com/guide/)
 - Privacy: [sunlikh.com/privacy](https://sunlikh.com/privacy)
-- Something is wrong, or you have a question: [sunlikh.com/contact](https://sunlikh.com/contact/)
+- Something is wrong, or you have a question: [sunlikh.com/contact](https://sunlikh.com/contact/) or [hello@sunlikh.com](mailto:hello@sunlikh.com)
 
 You have it already? New versions show in Settings → General. Your notes and settings stay.
