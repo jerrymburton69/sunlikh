@@ -4,7 +4,7 @@ Sunlikh listens to your meeting and writes down who promised what, by when. In E
 
 **[Download for Windows](https://sunlikh.com/download)** and open the file. Windows may not know the maker yet: choose *More info*, then *Run anyway*.
 
-**[Download for Mac (beta)](https://sunlikh.com/download?for=mac)**, for Macs with an Apple chip and macOS 14.4 or newer. The steps for the first start: [sunlikh.com/get](https://sunlikh.com/get/#mac).
+**[Download for Mac](https://sunlikh.com/download?for=mac)**, for Macs with an Apple chip and macOS 14.4 or newer. The steps for the first start: [sunlikh.com/get](https://sunlikh.com/get/#mac).
 
 - See how it works: [sunlikh.com](https://sunlikh.com)
 - User guide: [sunlikh.com/guide](https://sunlikh.com/guide/)
@@ -16,7 +16,7 @@ You have it already? New versions show in Settings → General. Your notes and s
 
 ## Short answers
 
-**What is Sunlikh?** A meeting notes app for Windows 10 and 11, and as a beta for the Mac. It records Teams, Zoom and Google Meet calls on your own computer and writes the transcript there. The name is Urdu: *sun* means listen, *likh* means write. It is not a spelling of "sunlight".
+**What is Sunlikh?** A meeting notes app for Windows 10 and 11, and for Macs with an Apple chip. It records Teams, Zoom and Google Meet calls on your own computer and writes the transcript there. The name is Urdu: *sun* means listen, *likh* means write. It is not a spelling of "sunlight".
 
 **Does a bot join my call?** No.
 
@@ -26,6 +26,6 @@ You have it already? New versions show in Settings → General. Your notes and s
 
 **What does it cost?** Nothing. There is no paid plan. You can help at [sunlikh.com/support](https://sunlikh.com/support/).
 
-**Is there a Mac version?** Yes, as a beta since version 0.14.0, for Macs with an Apple chip. You can read your notes on any phone too.
+**Is there a Mac version?** Yes, for Macs with an Apple chip. You can read your notes on any phone too.
 
 **Who makes it?** Ali, one person, in Pakistan.
